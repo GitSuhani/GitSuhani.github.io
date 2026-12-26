@@ -13,7 +13,7 @@ A clean, responsive 1-page personal portfolio hosted on GitHub Pages.
 - CSS3
 - GitHub Pages (deployment)
 
-## Featured Projects
+## Featured Projects-
 - **Smart Attendance Forecaster** — Safe-bunk budget and recovery streak planner for the 75% attendance threshold.
 
 ## Files
